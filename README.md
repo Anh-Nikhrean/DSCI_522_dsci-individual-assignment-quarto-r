@@ -7,7 +7,7 @@ The instructions are on the DSCI 522 course website.
 
 ### Published Report
 
-[View the Historical Horse Population in Canada Report]([YOUR_GITHUB_PAGES_URL](https://anh-nikhrean.github.io/DSCI_522_dsci-individual-assignment-quarto-r/))
+[View the Historical Horse Population in Canada Report]([https://anh-nikhrean.github.io/DSCI_522_dsci-individual-assignment-quarto-r/])
 
 ### Dependencies
 
